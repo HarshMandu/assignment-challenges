@@ -10,6 +10,7 @@ export default function Header(){
         <nav className={styles.nav}>
           <NavLink to="/posts" className={({isActive})=>isActive?styles.active:undefined}>Posts</NavLink>
           <NavLink to="/posts/new">Create</NavLink>
+          <NavLink to="/cart">Cart</NavLink>
         </nav>
       </div>
     </header>

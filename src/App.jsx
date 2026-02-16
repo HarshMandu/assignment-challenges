@@ -5,6 +5,7 @@ import Login from './pages/Login'
 import PostsList from './pages/PostsList'
 import CreatePost from './pages/CreatePost'
 import PostDetail from './pages/PostDetail'
+import Cart from './pages/Cart'
 
 export default function App() {
   return (
@@ -16,6 +17,7 @@ export default function App() {
           <Route path="/posts" element={<PostsList />} />
           <Route path="/posts/new" element={<CreatePost />} />
           <Route path="/posts/:id" element={<PostDetail />} />
+          <Route path="/cart" element={<Cart />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>
