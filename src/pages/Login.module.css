@@ -1,0 +1,17 @@
+.wrapper{display:flex;flex-direction:column;align-items:center;gap:18px;margin-top:36px}
+.card{display:flex;gap:0;border-radius:16px;overflow:hidden;max-width:980px;width:100%;background:transparent}
+.left{flex:1;padding:36px;background:linear-gradient(180deg,#fff,#fcfcff);border-radius:16px 0 0 16px;border:1px solid rgba(2,6,23,0.04)}
+.right{width:340px;background:linear-gradient(180deg,#4f46e5,#7c3aed);color:white;padding:28px;display:flex;align-items:center;justify-content:center}
+.brand{margin:0;font-size:28px}
+.lead{color:var(--muted);margin-top:8px}
+.form{margin-top:18px}
+.preview{max-width:260px;text-align:center}
+.preview h3{margin:0 0 6px}
+.error{color:var(--danger);font-size:13px;margin-top:6px}
+.footer{margin-top:6px}
+@media (max-width:900px){
+  .card{flex-direction:column}
+  .right{width:100%;border-radius:0 0 16px 16px;padding:20px}
+  .left{border-radius:16px 16px 0 0}
+}
+@media (max-width:420px){.left{padding:20px}.right{padding:18px}}
